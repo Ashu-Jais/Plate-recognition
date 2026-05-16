@@ -1,0 +1,7 @@
+tensorflow>=2.12
+opencv-python
+numpy
+matplotlib
+scikit-learn
+pandas
+kagglehub[pandas-datasets]
